@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(pg_isready *)",
+      "Bash(createdb sales_analytics)",
+      "Bash(pip list *)",
+      "Bash(pacman -Q)",
+      "Bash(curl -s https://pypi.org/)",
+      "Bash(python3 -c \"import pandas; print\\(pandas.__version__\\)\")",
+      "Bash(pacman *)",
+      "Bash(sudo pacman *)",
+      "Bash(python3 *)",
+      "Bash(/tmp/venv/bin/pip install *)",
+      "Bash(sudo systemctl *)"
+    ]
+  }
+}

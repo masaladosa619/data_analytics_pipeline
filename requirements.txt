@@ -1,0 +1,7 @@
+pandas
+faker
+SQLAlchemy
+psycopg2-binary
+seaborn
+matplotlib
+jupyter
